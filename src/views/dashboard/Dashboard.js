@@ -384,7 +384,7 @@ const Dashboard = () => {
                       'machine hip abduction',
                       'slow-eccentric ez-bar skull crusher',
                       'slow-eccentric bayesian curl',
-                      'tricep diverging pressdown (long rope or 2 ropes)',
+                      'triceps diverging pressdown (long rope or 2 ropes)',
                       'reverse grip cable curl',
                       'roman chair leg raise',
                       'machine lateral raise',
