@@ -799,7 +799,7 @@ const Dashboard = () => {
                 </CCol>
                 <CCol xs={4}>
                   <div className="text-secondary small text-uppercase fw-semibold">
-                    Percent Body Fat (PBF) 
+                    Percent Body Fat (PBF)
                   </div>
                   <div className="fw-bold fs-6">{profileStats.pbf}</div>
                 </CCol>
